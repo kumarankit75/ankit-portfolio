@@ -155,6 +155,18 @@ export const PROJECTS = [
     github:   'https://github.com/kumarankit75/youtube-clone',
     live:     'https://my-tubeclone.vercel.app/',
   },
+    {
+    id:       '003',
+    category: 'frontend',
+    label:    'Frontend · Event Management',
+    title:    'Eventease',
+    desc:     'EventMitra is an all-in-one event planning platform that helps users organize weddings, birthdays, and special occasions by booking venues and services quickly and hassle-free.',
+    tags:     ['React', 'Node.js', 'CSS'],
+    emoji:    '▶️',
+    bg:       'linear-gradient(135deg, #1a0808 0%, #3a1010 100%)',
+    github:   'https://github.com/kumarankit75/eventease',
+    live:     'https://eventease-cyan.vercel.app/',
+  },
 ]
 
 
